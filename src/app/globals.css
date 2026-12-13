@@ -1,0 +1,10 @@
+@import "tailwindcss" source("../");
+
+body {
+  font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid #147469;
+  outline-offset: 4px;
+}
